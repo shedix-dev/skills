@@ -1,12 +1,16 @@
 {
   "name": "shedix",
-  "description": "Cloud Linux machines for Claude Code, Codex and other coding agents: full Ubuntu with root and Docker, keeps working after your laptop closes, sleeps when idle. shedix.dev",
-  "owner": { "name": "shedix", "email": "hello@shedix.dev", "url": "https://shedix.dev" },
+  "description": "Every project gets a full computer of its own in the cloud, where Claude Code, Codex and any other agent work side by side, day and night. shedix.dev",
+  "owner": {
+    "name": "shedix",
+    "email": "hello@shedix.dev",
+    "url": "https://shedix.dev"
+  },
   "plugins": [
     {
       "name": "shedix",
       "source": "./plugins/shedix",
-      "description": "Start and drive shedix cloud Linux machines from your agent: move or fork this session to a machine so you can close the laptop, run work in parallel, or test on a fresh Ubuntu box."
+      "description": "Moves this session to the project's own cloud computer so you can close the laptop, hands several tasks to several agents there, and builds, tests and runs things on it."
     }
   ]
 }

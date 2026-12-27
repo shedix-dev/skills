@@ -1,7 +1,7 @@
 {
   "name": "shedix",
-  "description": "Cloud Linux machines for Claude Code, Codex and other coding agents: full Ubuntu with root and Docker, keeps working after your laptop closes, sleeps when idle. shedix.dev",
-  "version": "2026.11.6",
+  "description": "Every project gets a full computer of its own in the cloud, where Claude Code, Codex and any other agent work side by side, day and night. shedix.dev",
+  "version": "2026.12.27",
   "author": {
     "name": "shedix",
     "email": "hello@shedix.dev",
